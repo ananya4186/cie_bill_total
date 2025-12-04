@@ -1,0 +1,19 @@
+import sys
+
+rate_per_unit = 5.0  
+
+if len(sys.argv) == 2:
+    script_name = sys.argv[0]
+    units = float(sys.argv[1])
+    print("User provided input units:")
+else:
+    script_name = sys.argv[0]
+    units = 100.0
+    print("No input given, using default units (100):")
+
+bill_amount = units * rate_per_unit
+
+print("Script Name:", script_name)
+print("Units consumed:", units)
+print("Rate per unit :", rate_per_unit)
+print("Total electricity bill :", bill_amount)
